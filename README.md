@@ -1,23 +1,39 @@
-# Backup Health Check
+Status, starter template
+Not production ready
 
-Tool for verifying the presence and freshness of backup files.
+# Backup Monitoring Template
 
-Useful for managed service providers that monitor backup systems.
+Starter template for basic backup presence and freshness checks.
 
-## Features
+## Goal
 
-• Check backup directory  
-• Detect missing backups  
-• Warn if backups are outdated  
+Provide a structure for verifying backup runs and producing monitoring friendly output.
 
-## Usage
+## Intended checks
 
-python backup_check.py /backups
+• Backup files present  
+• Latest backup age  
+• Missing expected backups  
+• Simple summary report  
+
+## Inputs
+
+Define what you check, for example a folder path, a file pattern, or a backup system export.
 
 ## Output
 
-Console report showing backup status.
+Define your report format, for example console output, JSON, or CSV.
 
-## About
+## Exit codes
 
-Created by EvolvingDesk.
+0 ok  
+1 warning  
+2 critical  
+
+## Quick start
+
+Explain how to run the template locally.
+
+## Disclaimer
+
+This repository is a starter template and is not production ready.
